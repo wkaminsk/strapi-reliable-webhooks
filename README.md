@@ -2,13 +2,13 @@
 
 Plugin zapisuje zdarzenia w bazie Strapi, dostarcza je asynchronicznie i udostępnia historię w panelu administracyjnym. Gwarancja dostarczenia jest **co najmniej raz**: po awarii procesu w trakcie wysyłki odbiorca może dostać to samo zdarzenie ponownie.
 
-## Instalacja z GitHub
+## Instalacja
 
 ```sh
-npm install github:wkaminsk/strapi-reliable-webhooks
+npm install @wkaminsk/strapi-reliable-webhooks
 ```
 
-Włącz plugin w `config/plugins.ts` według przykładu niżej. W lokalnym projekcie można zamiast tego użyć `file:packages/strapi-reliable-webhooks`.
+Włącz plugin w `config/plugins.ts` według przykładu niżej. Kod źródłowy jest dostępny w [repozytorium GitHub](https://github.com/wkaminsk/strapi-reliable-webhooks). W lokalnym projekcie można zamiast tego użyć `file:packages/strapi-reliable-webhooks`.
 
 ## Konfiguracja
 
