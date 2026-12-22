@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reliable_webhook_deliveries",
+  "info": { "singularName": "delivery", "pluralName": "deliveries", "displayName": "Webhook delivery" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "content-manager": { "visible": false }, "content-type-builder": { "visible": false } },
+  "attributes": {
+    "dedupeKey": { "type": "string", "required": true, "unique": true },
+    "eventId": { "type": "string", "required": true },
+    "eventType": { "type": "string", "required": true },
+    "destination": { "type": "string", "required": true },
+    "payload": { "type": "json", "required": true, "private": true },
+    "status": { "type": "enumeration", "enum": ["queued", "processing", "delivered", "failed"], "required": true },
+    "attempts": { "type": "integer", "default": 0 },
+    "nextAttemptAt": { "type": "datetime" },
+    "leaseUntil": { "type": "datetime" },
+    "leaseToken": { "type": "string", "private": true },
+    "deliveredAt": { "type": "datetime" },
+    "lastStatusCode": { "type": "integer" },
+    "lastError": { "type": "text" }
+  }
+}

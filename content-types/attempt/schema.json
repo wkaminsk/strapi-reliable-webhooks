@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reliable_webhook_attempts",
+  "info": { "singularName": "attempt", "pluralName": "attempts", "displayName": "Webhook attempt" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "content-manager": { "visible": false }, "content-type-builder": { "visible": false } },
+  "attributes": {
+    "deliveryId": { "type": "integer", "required": true },
+    "number": { "type": "integer", "required": true },
+    "startedAt": { "type": "datetime", "required": true },
+    "finishedAt": { "type": "datetime", "required": true },
+    "statusCode": { "type": "integer" },
+    "responseBody": { "type": "text", "private": true },
+    "error": { "type": "text" },
+    "succeeded": { "type": "boolean", "required": true }
+  }
+}

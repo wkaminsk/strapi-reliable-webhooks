@@ -1,0 +1,13 @@
+{
+  "name": "strapi-reliable-webhooks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Durable outbound webhooks for Strapi 5",
+  "license": "MIT",
+  "strapi": { "name": "reliable-webhooks", "kind": "plugin", "displayName": "Niezawodne webhooki" },
+  "exports": { "./strapi-server": "./server.js", "./strapi-admin": { "import": "./admin.mjs", "default": "./admin.mjs" }, "./package.json": "./package.json" },
+  "files": ["server.js", "admin.mjs", "lib", "content-types", "README.md"],
+  "scripts": { "test": "node --test tests/*.test.cjs", "test:integration": "node tests/integration.cjs" },
+  "engines": { "node": ">=22" },
+  "peerDependencies": { "@strapi/strapi": "^5.0.0" }
+}
